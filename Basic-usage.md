@@ -9,7 +9,6 @@ $account = new Account('api_url', 'client_number', 'username', 'password');
 ```
 
 Or you can create your own by implement the interface.
-```
 
 You can find the correct API URL for your location in the [official MyGLS docs](https://api.mygls.hu/).
 
