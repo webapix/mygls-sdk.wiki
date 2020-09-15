@@ -1,0 +1,25 @@
+``` php
+use GuzzleHttp\Client as HttpClient;
+use Webapix\GLS\Client;
+use Webapix\Requests\GetPrintedLabels;
+
+$account = new DefaultAccount();
+
+$client = new Client(new HttpClient);
+
+$request = new GetPrintedLabels();
+
+// You can add multiple ParcelIds:
+$request->addParcelId(123456789);
+$request->addParcelId(987654321);
+
+/** @var \Webapix\GLS\Responses\PrepareLabels $response */
+$response = $client->on($account)->request($request);
+
+if ($response->successfull()) {
+
+    // get the pdf
+    $response->getPdf();
+
+}
+```
