@@ -10,6 +10,7 @@
 | AddresseeOnly |  Addressee Only Service | GLS hands over the parcel exclusively to the person stated by the sender – and only on proof of identity. |
 | Guaranteed24 |  Guaranteed 24 Service | Delivery to any destination in Hungary before 17.00 the next working day. |
 | PickAndShip |  Pick & Ship Service | GLS collects parcels from any address of your choice and delivers them directly to the desired recipient. |
+| PickAndReturn |  Pick & Return Service | GLS collects parcels from any address and brings them to the client. |
 | Saturday |  Saturday Service | Weekend parcel shipment. |
 | ScheduledDelivery |  Scheduled Delivery Service | Senders define a 2-hour delivery time window in which GLS will deliver the parcel to the desired recipient. |
 | Exchange |  Exchange Service | Efficient goods exchange: GLS delivers parcels and swaps them with others at the same time and then transports these to the GLS customers’ premises or another business address of their choice. |
