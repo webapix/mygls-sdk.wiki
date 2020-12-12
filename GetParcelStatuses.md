@@ -30,3 +30,21 @@ if ($response->successfull()) {
 
 }
 ```
+
+You can change the language of status texts with setLanguageIsoCode method. Check the official docs for supported languages.
+
+``` php
+$request->setLanguageIsoCode('HU');
+```
+
+If you want, you can download the POD (proof of delivery) file:
+
+``` php
+$request->returnWithPodFile();
+```
+
+Then you can access the PDF with getPODPdf() method:
+
+``` php
+$response->getPODPdf()
+```
