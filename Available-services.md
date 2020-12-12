@@ -1,9 +1,11 @@
 
 | Service class   |      Service name      |  Description |
 |----------|:-------------:|------|
+| Contact |  Contact service  | GLS notifies recipients by phone about the delivery of parcels. |
 | DayDefinite |  Day Definite service  | Senders can choose in advance one day within five working days after collection, on which GLS should deliver the parcels. |
 | FlexDelivery |  Flex Delivery service  | GLS informs recipients about the delivery and offers a variety of delivery options to choose from. |
 | FlexDeliverySMS |  Flex Delivery SMS service  | GLS informs recipients about the delivery and offers a variety of delivery options to choose from. |
+| Insurance |  Insurance service  | Additional coverage on a one-off basis: Extra protection for selected parcels. |
 | ParcelShopDelivery |  Parcel Shop Delivery service  | GLS delivers parcels directly to a ParcelShop. |
 | SMS |  SMS Service | GLS informs recipients via text message about parcel delivery. |
 | SMSPreAdvice |  SMS Pre Advice Service | GLS notifies recipients via text message about the delivery of domestic parcels, giving a three hour time frame. |
