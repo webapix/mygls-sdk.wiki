@@ -41,6 +41,18 @@ $parcel->setDeliveryInfo(
 );
 ```
 
+> :warning: **Considering the API updates pushed to production by GLS in March 2021, unfortunately, for PSD services the address data has also become mandatory.
+With the update the country code has become compulsory, while the rest of the data can be sent blank. Until further API changes are made in this regard, please keep using the provided Webapix\GLS\Models\Address model.**
+
+```php
+use Webapix\GLS\Models\Address;
+
+$deliveryAddress = new Address('John Doe', 'HU', '', '', '', '');
+$deliveryAddress->setContactName('John Doe');
+$deliveryAddress->setContactEmail('johndoe@example.com');
+$deliveryAddress->setContactPhone('+3630123456789');
+```
+
 ## Optional parameters:
 
 Set the cash on delivery amount:
