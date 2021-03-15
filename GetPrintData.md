@@ -4,20 +4,14 @@ returns data for custom generating labels.
 ``` php
 use GuzzleHttp\Client as HttpClient;
 use Webapix\GLS\Client;
-use Webapix\GLS\Models\Parcel;
 use Webapix\Requests\GetPrintData;
 
 $account = new DefaultAccount();
 
-$parcel = (new Parcel)
-    ->setClientNumber($account->clientNumber())
-    ->setPickupAddress(<class that extends \Webapix\GLS\Contracts\Address>)
-    ->setDeliveryInfo(<class that extends \Webapix\GLS\Contracts\Contact>);
-
 $client = new Client(new HttpClient);
 
 $request = new GetPrintData();
-$request->addParcel($parcel);
+$request->addParcelId(256234);
 
 /** @var \Webapix\GLS\Responses\GetPrintData $response */
 $response = $client->on($account)->request($request);
@@ -28,4 +22,11 @@ if ($response->successfull()) {
     $response->printLabelsInfo();
 
 }
+```
+
+Alternatively, you can add a Parcel object instead of parcel id:
+
+``` php
+$request = new GetPrintData();
+$request->addParcel(new Webapix\GLS\Models\Parcel);
 ```
