@@ -33,3 +33,11 @@ if ($response->successfull()) {
 
 }
 ```
+
+You can set the label format:
+
+``` php
+$request->typeOfPrinter('Thermo');
+```
+
+Possible values: A4_2x2, A4_4x1, Connect, Thermo
