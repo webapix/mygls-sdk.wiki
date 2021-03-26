@@ -8,7 +8,7 @@
   * [[ Available requests ]]
   * [[ Available services ]]
 * Examples
-  * [[ Create an order example ]]
+  * [ Full example ](https://github.com/webapix/mygls-sdk/wiki/Create-an-order-example)
   * [[ PrepareLabels ]]
   * [[ GetPrintedLabels ]]
   * [[ PrintLabels ]]
