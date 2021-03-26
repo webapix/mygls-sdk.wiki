@@ -60,14 +60,15 @@ $response = $client->on($account)->request($request);
 
 if ($response->successfull()) {
 
-    // get the pdf
+    // show the pdf
     header('Content-Type: application/pdf');
     die($response->getPdf());
 
     // get the parcels information: ParcelId, ParcelNumber ...
     //$response->printLabelsInfo();
 
-} else {
-    die($response->errors()->firstErrorMessage());
-}
+} 
+ 
+die($response->errors()->firstErrorMessage());
+
 ```
