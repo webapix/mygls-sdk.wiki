@@ -8,6 +8,7 @@
   * [[ Available requests ]]
   * [[ Available services ]]
 * Examples
+  * [[ Create an order example ]]
   * [[ PrepareLabels ]]
   * [[ GetPrintedLabels ]]
   * [[ PrintLabels ]]
