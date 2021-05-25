@@ -29,6 +29,6 @@ if ($response->successfull()) {
     /** @var \Webapix\GLS\Models\ParcelInfo[] $parcelsInfo */
     $parcelsInfo = $response->parcelInfoList();
     // $parcelsInfo[0]->parcelId;
-    // $parcelsInfo[0]-> clientReference;
+    // $parcelsInfo[0]->clientReference;
 }
 ```
