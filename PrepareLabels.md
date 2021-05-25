@@ -24,8 +24,11 @@ $response = $client->on($account)->request($request);
 
 if ($response->successfull()) {
 
-    // get the parcels information: ParcelId, ParcelNumber ...
-    $response->printLabelsInfo();
+    // get the parcels information: ParcelId, clientReference:
 
+    /** @var \Webapix\GLS\Models\ParcelInfo[] $parcelsInfo */
+    $parcelsInfo = $response->parcelInfoList();
+    // $parcelsInfo[0]->parcelId;
+    // $parcelsInfo[0]-> clientReference;
 }
 ```
