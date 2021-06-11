@@ -63,6 +63,9 @@ if ($response->successfull()) {
     // get the parcels information: ParcelId, ParcelNumber ...
     //$response->printLabelsInfo();
 
+    // get the original response body (it's available for every requests)
+    //$response->data();
+
     // show the pdf
     header('Content-Type: application/pdf');
     die($response->getPdf());
