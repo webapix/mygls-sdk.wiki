@@ -1,3 +1,5 @@
+Generates parcel numbers and PDF document contains labels in byte array format. You can download/generate the labels only once, MyGLS doesn't support calling GetPrintedLabels multiple times for the same parcel.
+
 ``` php
 use GuzzleHttp\Client as HttpClient;
 use Webapix\GLS\Client;
