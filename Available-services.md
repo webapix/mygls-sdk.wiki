@@ -19,4 +19,6 @@
 | StandBy |  Stand By Service | Pick-up at the addressee’s choice: GLS stores the recipient’s parcel for collection at a suitable time. |
 | ThinkGreen |  Think Green Service | Compensation for CO2 emissions arising from the delivery of packages. |
 
+You can create a custom service by implementing the `\Webapix\GLS\Contracts\Service` interface.
+
 For more information please check the [Official MyGLS Docs](https://api.mygls.hu/) and the examples.
