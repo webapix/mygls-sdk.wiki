@@ -6,7 +6,7 @@ PDF document containing labels
 use GuzzleHttp\Client as HttpClient;
 use Webapix\GLS\Client;
 use Webapix\GLS\Models\Parcel;
-use Webapix\Requests\PrintLabels;
+use Webapix\GLS\Requests\PrintLabels;
 
 $account = new DefaultAccount();
 
